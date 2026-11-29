@@ -1,0 +1,21 @@
+# TIU Data Analysis — Barcha Amaliy Topshiriqlar (Sana Bo'yicha)
+
+Ushbu repozitoriy **Tashkent International University (TIU)** — *Data Analysis* kursi doirasida ustoz ([sarvarbek-zafar/TIU_data_analysis](https://github.com/sarvarbek-zafar/TIU_data_analysis)) tomonidan berilgan barcha amaliy topshiriqlar va oraliq nazoratning to'liq bajarilgan, ishga tushirilgan (`executed`) versiyalarini o'z ichiga oladi.
+
+Barcha papkalar topshiriq berilgan **sana ketma-ketligida** tartiblangan.
+
+## Topshiriqlar ro'yxati
+
+| # | Sana | Mavzu | Notebook | Holat |
+|---:|---|---|---|---|
+| 1 | `2026-10-16` | **5-amaliyot:** Ma'lumotlarni tozalash va tayyorlash (`NaN`, dublikatlar, tiplar, IQR, konsistentlik + `cafe_sales_hammasi.csv`) | [`amaliyot-05-tozalash.ipynb`](./01_2026-10-16_amaliyot_05_tozalash/amaliyot-05-tozalash.ipynb) | ✅ Bajarilgan |
+| 2 | `2026-10-23` | **6-amaliyot:** Ma'lumotlarni birlashtirish va qayta shakllantirish (`concat`, `merge`, `join`, `pivot`, `melt`, `stack/unstack`) | [`amaliyot-06-birlashtirish.ipynb`](./02_2026-10-23_amaliyot_06_birlashtirish/amaliyot-06-birlashtirish.ipynb) | ✅ Bajarilgan |
+| 3 | `2026-10-30` | **Oraliq nazorat:** NumPy va pandas (1–6 mavzular) + `tekshirish.py` | [`oraliq_nazorat_last.ipynb`](./03_2026-10-30_oraliq_nazorat/oraliq_nazorat_last.ipynb) | ✅ Bajarilgan |
+| 4 | `2026-11-06` | **8-amaliyot:** `matplotlib` bilan grafik chizish va tahlil qilish (Line, Bar, Hist, Boxplot, Scatter, Subplots, Mini-loyiha) | [`amaliyot_08_matplotlib.ipynb`](./04_2026-11-06_amaliyot_08_matplotlib/amaliyot_08_matplotlib.ipynb) | ✅ Bajarilgan |
+| 5 | `2026-11-13` | **10-amaliyot:** `seaborn` bilan odatlar va imtihon natijasi (`student_habits_performance.csv`) | [`amaliyot-10-seaborn-odatlar.ipynb`](./05_2026-11-13_amaliyot_10_seaborn/amaliyot-10-seaborn-odatlar.ipynb) | ✅ Bajarilgan |
+| 6 | `2026-11-20` | **7-amaliyot:** Statistik detektiv — sonlar ortidagi haqiqat (`mean/median/mode`, `std/CV`, IQR/Tukey, `z-score`, Pearson/Spearman) | [`amaliyot-07-statistika.ipynb`](./06_2026-11-20_amaliyot_07_statistika/amaliyot-07-statistika.ipynb) | ✅ Bajarilgan |
+| 7 | `2026-11-26` | **Yakuniy amaliy ish:** Talabalar hayoti — 36 ta mustaqil topshiriq (`Student_Depression_Dataset.csv` + eksport fayllar) | [`Data_Analysis_namunalar_va_topshiriqlar.ipynb`](./07_2026-11-26_talabalar_hayoti_tahlil/Data_Analysis_namunalar_va_topshiriqlar.ipynb) | ✅ Bajarilgan |
+
+## Eslatma
+- Har bir papkada notebook ishlashi uchun kerakli `.csv` va `.py` fayllar birga joylashtirilgan.
+- Barcha notebooklar `jupyter nbconvert --execute` orqali to'liq ishga tushirilgan va barcha tekshiruv (`assert`) katakchalari muvaffaqiyatli o'tgan.
