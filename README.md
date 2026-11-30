@@ -16,6 +16,24 @@ Barcha papkalar topshiriq berilgan **sana ketma-ketligida** tartiblangan.
 | 6 | `2026-11-20` | **7-amaliyot:** Statistik detektiv — sonlar ortidagi haqiqat (`mean/median/mode`, `std/CV`, IQR/Tukey, `z-score`, Pearson/Spearman) | [`amaliyot-07-statistika.ipynb`](./06_2026-11-20_amaliyot_07_statistika/amaliyot-07-statistika.ipynb) | ✅ Bajarilgan |
 | 7 | `2026-11-26` | **Yakuniy amaliy ish:** Talabalar hayoti — 36 ta mustaqil topshiriq (`Student_Depression_Dataset.csv` + eksport fayllar) | [`Data_Analysis_namunalar_va_topshiriqlar.ipynb`](./07_2026-11-26_talabalar_hayoti_tahlil/Data_Analysis_namunalar_va_topshiriqlar.ipynb) | ✅ Bajarilgan |
 
+## Tayyor kodlar kutubxonasi (`da_utils` + Jupyter Snippets)
+
+Istalgan Jupyter notebookda qayta ishlatiladigan tayyor funksiyalar to'plami va barcha mavzular bo'yicha snippetlar katalogi:
+
+- **Python kutubxonasi:** [`da_utils/`](./da_utils/) (`cleaning.py`, `reshape.py`, `stats.py`, `viz.py`, `ml.py`)
+- **Jupyter Snippets katalogi:** [`da_utils/jupyter_snippets_katalogi.ipynb`](./da_utils/jupyter_snippets_katalogi.ipynb)
+- **Unit testlar:** [`tests/test_da_utils.py`](./tests/test_da_utils.py) (`pytest` bilan tekshirilgan)
+
+```python
+import da_utils as du
+
+du.apply_default_style()
+du.tozalik_hisoboti(df)
+du.summary_stats(df)
+du.plot_corr_heatmap(df)
+results, models = du.evaluate_regression_baselines(df, target_col="exam_score")
+```
+
 ## Eslatma
 - Har bir papkada notebook ishlashi uchun kerakli `.csv` va `.py` fayllar birga joylashtirilgan.
 - Barcha notebooklar `jupyter nbconvert --execute` orqali to'liq ishga tushirilgan va barcha tekshiruv (`assert`) katakchalari muvaffaqiyatli o'tgan.
