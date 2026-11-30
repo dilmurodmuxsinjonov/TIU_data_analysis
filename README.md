@@ -34,6 +34,14 @@ du.plot_corr_heatmap(df)
 results, models = du.evaluate_regression_baselines(df, target_col="exam_score")
 ```
 
+## Ehtimoliy savollar bazasi (120 ta savol + alohida javoblar)
+
+Imtihonga mustaqil tayyorlanish uchun barcha 8 bo'lim (NumPy, Pandas, Tozalash, Birlashtirish/Pivot/Melt, Statistika, Matplotlib, Seaborn, Machine Learning) bo'yicha yirik savollar bazasi:
+
+- **Savollar (faqat savollar, 120 ta):** [`savollar_bazasi/savollar.md`](./savollar_bazasi/savollar.md) | [`savollar_bazasi.json`](./savollar_bazasi/savollar_bazasi.json)
+- **Alohida javoblar kaliti (120 ta):** [`savollar_bazasi/javoblar.md`](./savollar_bazasi/javoblar.md) | [`javoblar_bazasi.json`](./savollar_bazasi/javoblar_bazasi.json)
+- **Interaktiv sinov daftari (Jupyter):** [`savollar_bazasi/amaliy_sinov_mashq.ipynb`](./savollar_bazasi/amaliy_sinov_mashq.ipynb)
+
 ## Eslatma
 - Har bir papkada notebook ishlashi uchun kerakli `.csv` va `.py` fayllar birga joylashtirilgan.
 - Barcha notebooklar `jupyter nbconvert --execute` orqali to'liq ishga tushirilgan va barcha tekshiruv (`assert`) katakchalari muvaffaqiyatli o'tgan.

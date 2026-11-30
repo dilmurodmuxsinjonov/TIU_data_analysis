@@ -1,0 +1,962 @@
+[
+  {
+    "id": "1.1",
+    "section": 1,
+    "topic": "NumPy asoslari",
+    "difficulty": "oson",
+    "type": "amaliy",
+    "question": "`harorat = np.array([12.5, 15.0, 9.8, 20.1, 17.3])` massivining o'rtacha qiymati, minimumi va maksimumini toping."
+  },
+  {
+    "id": "1.2",
+    "section": 1,
+    "topic": "NumPy asoslari",
+    "difficulty": "oson",
+    "type": "amaliy",
+    "question": "`narxlar = np.array([10000, 25000, 8000, 15000])` massividagi barcha narxlarga sikl ishlatmasdan 15% chegirma qo'llang."
+  },
+  {
+    "id": "1.3",
+    "section": 1,
+    "topic": "NumPy asoslari",
+    "difficulty": "oson",
+    "type": "amaliy",
+    "question": "`a = np.array([4, 15, 22, 9, 30, 11])` massividan 15 dan katta barcha elementlarni boolean mask bilan ajratib oling."
+  },
+  {
+    "id": "1.4",
+    "section": 1,
+    "topic": "NumPy asoslari",
+    "difficulty": "oson",
+    "type": "nazariy",
+    "question": "Python `list` va NumPy `ndarray` o'rtasidagi 3 ta asosiy farqni sanab o'ting."
+  },
+  {
+    "id": "1.5",
+    "section": 1,
+    "topic": "NumPy asoslari",
+    "difficulty": "oson",
+    "type": "amaliy",
+    "question": "0 dan 100 gacha (100 ham kirsin) teng oraliqli 11 ta son yaratuvchi NumPy buyrug'ini yozing."
+  },
+  {
+    "id": "1.6",
+    "section": 1,
+    "topic": "NumPy asoslari",
+    "difficulty": "orta",
+    "type": "amaliy",
+    "question": "`savdo` matritsasi shakli `(5, 4)` (5 filial × 4 oy). Har bir filialning 4 oylik jami savdosini va har bir oyning barcha filiallar bo'yicha o'rtachasini toping."
+  },
+  {
+    "id": "1.7",
+    "section": 1,
+    "topic": "NumPy asoslari",
+    "difficulty": "orta",
+    "type": "amaliy",
+    "question": "`ballar = np.array([45, 72, 88, 59, 95, 60])` massivida 60 va undan yuqori qiymatlarni `'Otdi'`, pastlarini `'Yiqildi'` deb belgilang (siklsiz)."
+  },
+  {
+    "id": "1.8",
+    "section": 1,
+    "topic": "NumPy asoslari",
+    "difficulty": "orta",
+    "type": "kod_tahlil",
+    "question": "Quyidagi kod natijasi nima bo'ladi?\n```python\na = np.array([10, 20, 30, 40])\nb = a[1:3]\nb[0] = 999\nprint(a)\n```"
+  },
+  {
+    "id": "1.9",
+    "section": 1,
+    "topic": "NumPy asoslari",
+    "difficulty": "orta",
+    "type": "amaliy",
+    "question": "`x = np.array([-5, 12, 108, 45, 130, 0])` massividagi barcha qiymatlarni `[0, 100]` oralig'iga cheklang (0 dan kichigi 0, 100 dan kattasi 100 bo'lsin)."
+  },
+  {
+    "id": "1.10",
+    "section": 1,
+    "topic": "NumPy asoslari",
+    "difficulty": "orta",
+    "type": "amaliy",
+    "question": "`a = np.array([12, 45, 7, 89, 34])` massivida eng katta elementning qiymatini emas, uning **indeksini** toping."
+  },
+  {
+    "id": "1.11",
+    "section": 1,
+    "topic": "NumPy asoslari",
+    "difficulty": "orta",
+    "type": "amaliy",
+    "question": "Uzunligi 12 bo'lgan 1D massivni (`np.arange(1, 13)`) 3 qator va 4 ustunli 2D matritsaga aylantiring hamda oxirgi ustunni ajratib oling."
+  },
+  {
+    "id": "1.12",
+    "section": 1,
+    "topic": "NumPy asoslari",
+    "difficulty": "orta",
+    "type": "nazariy",
+    "question": "NumPy'da **broadcasting** nima? `(3, 4)` shakldagi matritsaga `(4,)` shakldagi vektorni qo'shsa bo'ladimi? `(3,)` shakldagi vektornichi?"
+  },
+  {
+    "id": "1.13",
+    "section": 1,
+    "topic": "NumPy asoslari",
+    "difficulty": "murakkab",
+    "type": "amaliy",
+    "question": "`m = np.array([[10, 20, 30], [5, 15, 25]])` matritsasining har bir qatorini o'z qatori yig'indisiga bo'lib, ulushlarga (har qator yig'indisi 1.0 bo'ladigan) aylantiring."
+  },
+  {
+    "id": "1.14",
+    "section": 1,
+    "topic": "NumPy asoslari",
+    "difficulty": "murakkab",
+    "type": "amaliy",
+    "question": "`x = np.array([10.0, np.nan, 20.0, 30.0, np.nan])` massivida `np.mean(x)` nima qaytaradi va `NaN`larni inobatga olmay o'rtachani qanday hisoblash kerak?"
+  },
+  {
+    "id": "1.15",
+    "section": 1,
+    "topic": "NumPy asoslari",
+    "difficulty": "murakkab",
+    "type": "amaliy",
+    "question": "Murakkab boolean shart: `a = np.array([5, 12, 18, 25, 31, 40])` massividan `10` va `30` orasidagi (chegaralar kirmaydi) **juft** sonlar nechta ekanini bir qatorda toping."
+  },
+  {
+    "id": "2.1",
+    "section": 2,
+    "topic": "Pandas DataFrame asoslari, loc/iloc va groupby",
+    "difficulty": "oson",
+    "type": "amaliy",
+    "question": "`df` DataFrame'ning o'lchamini, ustun nomlarini, ustun turlarini va dastlabki 5 qatorini chiqaruvchi buyruqlarni yozing."
+  },
+  {
+    "id": "2.2",
+    "section": 2,
+    "topic": "Pandas DataFrame asoslari, loc/iloc va groupby",
+    "difficulty": "oson",
+    "type": "nazariy",
+    "question": "`df.loc[0:3]` va `df.iloc[0:3]` o'rtasidagi ikkita muhim farq nima?"
+  },
+  {
+    "id": "2.3",
+    "section": 2,
+    "topic": "Pandas DataFrame asoslari, loc/iloc va groupby",
+    "difficulty": "oson",
+    "type": "amaliy",
+    "question": "`talabalar` jadvalidan `guruh == 'A'` va `ball >= 80` shartini qanoatlantiruvchi talabalarning faqat `ism` va `ball` ustunlarini ajratib oling."
+  },
+  {
+    "id": "2.4",
+    "section": 2,
+    "topic": "Pandas DataFrame asoslari, loc/iloc va groupby",
+    "difficulty": "oson",
+    "type": "amaliy",
+    "question": "`talabalar` jadvalida eng yuqori ball olgan talabaning **ismini** toping."
+  },
+  {
+    "id": "2.5",
+    "section": 2,
+    "topic": "Pandas DataFrame asoslari, loc/iloc va groupby",
+    "difficulty": "oson",
+    "type": "amaliy",
+    "question": "`df['shahar']` ustunidagi har bir shaharning nechta marta uchraganini va uning foiz ulushini toping."
+  },
+  {
+    "id": "2.6",
+    "section": 2,
+    "topic": "Pandas DataFrame asoslari, loc/iloc va groupby",
+    "difficulty": "orta",
+    "type": "amaliy",
+    "question": "`df` jadvalidan shahri `'Toshkent'`, `'Samarqand'` yoki `'Buxoro'` bo'lgan qatorlarni `|` takrorlamasdan ixcham filtrlang."
+  },
+  {
+    "id": "2.7",
+    "section": 2,
+    "topic": "Pandas DataFrame asoslari, loc/iloc va groupby",
+    "difficulty": "orta",
+    "type": "amaliy",
+    "question": "`talabalar` jadvalini avval `guruh` bo'yicha o'sish, har bir guruh ichida esa `ball` bo'yicha **kamayish** tartibida saralang."
+  },
+  {
+    "id": "2.8",
+    "section": 2,
+    "topic": "Pandas DataFrame asoslari, loc/iloc va groupby",
+    "difficulty": "orta",
+    "type": "amaliy",
+    "question": "`df` jadvalidan `vaqtincha` ustunini o'chiring va `ball` ustuni nomini `imtihon_bali` ga o'zgartiring (asl jadvalni buzmasdan yangi `df2` yarating)."
+  },
+  {
+    "id": "2.9",
+    "section": 2,
+    "topic": "Pandas DataFrame asoslari, loc/iloc va groupby",
+    "difficulty": "orta",
+    "type": "amaliy",
+    "question": "`df['CGPA']` ustunidan 3 toifali `CGPA_group` ustuni yarating: `3.0 dan kichik`, `3.0 dan 3.5 gacha (3.5 kirmaydi)`, `3.5 va undan yuqori`."
+  },
+  {
+    "id": "2.10",
+    "section": 2,
+    "topic": "Pandas DataFrame asoslari, loc/iloc va groupby",
+    "difficulty": "orta",
+    "type": "amaliy",
+    "question": "`df['Depression']` (`'Yes'` / `'No'`) ustunidan `1` / `0` qiymatli `Depression_flag` ustunini yarating va `Yes` ulushini foizda hisoblang."
+  },
+  {
+    "id": "2.11",
+    "section": 2,
+    "topic": "Pandas DataFrame asoslari, loc/iloc va groupby",
+    "difficulty": "orta",
+    "type": "amaliy",
+    "question": "Har bir `shahar` bo'yicha talabalar soni, o'rtacha ball, median ball va maksimal ballni **bitta** `groupby().agg()` jadvalida hisoblang."
+  },
+  {
+    "id": "2.12",
+    "section": 2,
+    "topic": "Pandas DataFrame asoslari, loc/iloc va groupby",
+    "difficulty": "murakkab",
+    "type": "nazariy",
+    "question": "`groupby().agg('mean')` va `groupby().transform('mean')` o'rtasidagi asosiy farq nima va `transform` qachon kerak bo'ladi?"
+  },
+  {
+    "id": "2.13",
+    "section": 2,
+    "topic": "Pandas DataFrame asoslari, loc/iloc va groupby",
+    "difficulty": "murakkab",
+    "type": "kod_tahlil",
+    "question": "Nima uchun `df[df['ball'] > 80]['holat'] = 'Alo'` yozish xato (`SettingWithCopyWarning` yoki o'zgarish saqlanmasligi) keltirib chiqarishi mumkin? To'g'ri yozilishi qanday?"
+  },
+  {
+    "id": "2.14",
+    "section": 2,
+    "topic": "Pandas DataFrame asoslari, loc/iloc va groupby",
+    "difficulty": "murakkab",
+    "type": "amaliy",
+    "question": "Har bir `guruh` ichida eng yuqori ball olgan **top-2** talabani ajratib oluvchi Pandas kodini yozing."
+  },
+  {
+    "id": "2.15",
+    "section": 2,
+    "topic": "Pandas DataFrame asoslari, loc/iloc va groupby",
+    "difficulty": "murakkab",
+    "type": "amaliy",
+    "question": "`df` jadvalidan faqat sonli ustunlarni avtomatik tanlang va har bir ustunning o'rtacha qiymatidan katta qiymatlar ulushini hisoblang."
+  },
+  {
+    "id": "3.1",
+    "section": 3,
+    "topic": "Ma'lumotlarni tozalash (Data Cleaning)",
+    "difficulty": "oson",
+    "type": "kod_tahlil",
+    "question": "Nima uchun `df[df['narx'] == np.nan]` yoki `df[df['narx'] == None]` bo'sh jadval qaytaradi? To'g'ri tekshirish usuli qanday?"
+  },
+  {
+    "id": "3.2",
+    "section": 3,
+    "topic": "Ma'lumotlarni tozalash (Data Cleaning)",
+    "difficulty": "oson",
+    "type": "amaliy",
+    "question": "Har bir ustundagi bo'sh qiymatlar sonini va foizini faqat bo'sh qiymati bor ustunlar uchun chiqaring."
+  },
+  {
+    "id": "3.3",
+    "section": 3,
+    "topic": "Ma'lumotlarni tozalash (Data Cleaning)",
+    "difficulty": "oson",
+    "type": "nazariy",
+    "question": "Bo'sh qiymatlarning uch turi — **MCAR, MAR va MNAR** nimasi bilan farq qiladi? Qaysi birida `dropna()` natijani tizimli siljitib yuboradi?"
+  },
+  {
+    "id": "3.4",
+    "section": 3,
+    "topic": "Ma'lumotlarni tozalash (Data Cleaning)",
+    "difficulty": "oson",
+    "type": "amaliy",
+    "question": "CSV faylni o'qishdayoq `0`, `99`, `-999` va `'N/A'` qiymatlarini yashirin `NaN` sifatida yuklang."
+  },
+  {
+    "id": "3.5",
+    "section": 3,
+    "topic": "Ma'lumotlarni tozalash (Data Cleaning)",
+    "difficulty": "oson",
+    "type": "amaliy",
+    "question": "`df['shahar']` ustunidagi `' Toshkent '`, `'TOSHKENT'`, `'toshkent'` kabi qiymatlarni bir xil `'Toshkent'` formatiga keltiring."
+  },
+  {
+    "id": "3.6",
+    "section": 3,
+    "topic": "Ma'lumotlarni tozalash (Data Cleaning)",
+    "difficulty": "orta",
+    "type": "amaliy",
+    "question": "`narxlar = pd.Series(['4500', '12 000', '8,000', \"noma'lum\", '3000 som'])` ustunini `float` tipiga xatosiz o'giring (`noma'lum` → `NaN`)."
+  },
+  {
+    "id": "3.7",
+    "section": 3,
+    "topic": "Ma'lumotlarni tozalash (Data Cleaning)",
+    "difficulty": "orta",
+    "type": "amaliy",
+    "question": "`df['narx']` ustunidagi bo'sh qiymatlarni global o'rtacha bilan emas, har bir `kategoriya` ning o'z **medianasi** bilan to'ldiring va avval bo'sh bo'lganini ko'rsatuvchi `narx_bosh_edi` ustuni qo'shing."
+  },
+  {
+    "id": "3.8",
+    "section": 3,
+    "topic": "Ma'lumotlarni tozalash (Data Cleaning)",
+    "difficulty": "orta",
+    "type": "nazariy",
+    "question": "Nima uchun dublikatlarni tekshirishdan **oldin** matn ustunlarini tozalash (`strip`, `lower`) va `subset=` parametrini ko'rsatish muhim?"
+  },
+  {
+    "id": "3.9",
+    "section": 3,
+    "topic": "Ma'lumotlarni tozalash (Data Cleaning)",
+    "difficulty": "orta",
+    "type": "amaliy",
+    "question": "Bir mijoz bir necha marta yangilangan jadvalda har bir `mijoz_id` uchun faqat **eng so'nggi** (`yangilangan_vaqt` eng katta) yozuvni qoldiring."
+  },
+  {
+    "id": "3.10",
+    "section": 3,
+    "topic": "Ma'lumotlarni tozalash (Data Cleaning)",
+    "difficulty": "orta",
+    "type": "amaliy",
+    "question": "Regex yordamida `telefon` ustunidan barcha raqam bo'lmagan belgilarni olib tashlang va `^+998\\d{9}$` formatiga mos kelishini tekshiring."
+  },
+  {
+    "id": "3.11",
+    "section": 3,
+    "topic": "Ma'lumotlarni tozalash (Data Cleaning)",
+    "difficulty": "orta",
+    "type": "nazariy",
+    "question": "`df['x'].replace(a, b)` va `df['x'].str.replace(a, b)` o'rtasidagi farq nima?"
+  },
+  {
+    "id": "3.12",
+    "section": 3,
+    "topic": "Ma'lumotlarni tozalash (Data Cleaning)",
+    "difficulty": "orta",
+    "type": "amaliy",
+    "question": "`df['maosh']` ustunida IQR usuli bilan outlier chegaralarini hisoblang va outlierlarni **o'chirmasdan** `maosh_outlier` boolean ustunida belgilang."
+  },
+  {
+    "id": "3.13",
+    "section": 3,
+    "topic": "Ma'lumotlarni tozalash (Data Cleaning)",
+    "difficulty": "murakkab",
+    "type": "amaliy",
+    "question": "Konsistentlik tekshiruvi: `xodimlar` jadvalida `tugilgan_sana` va `ishga_kirgan` ustunlaridan ishga kirish yoshini hisoblang hamda 18 yoshdan kichik yoki `tugilgan_sana > ishga_kirgan` qatorlarni toping."
+  },
+  {
+    "id": "3.14",
+    "section": 3,
+    "topic": "Ma'lumotlarni tozalash (Data Cleaning)",
+    "difficulty": "murakkab",
+    "type": "amaliy",
+    "question": "`cafe` jadvalida `Jami_summa` bo'sh (`NaN`), lekin `Miqdor` va `Birlik_narxi` ma'lum bo'lgan qatorlarda `Jami_summa` ni formula orqali tiklang."
+  },
+  {
+    "id": "3.15",
+    "section": 3,
+    "topic": "Ma'lumotlarni tozalash (Data Cleaning)",
+    "difficulty": "murakkab",
+    "type": "nazariy",
+    "question": "Ma'lumot tozalashning to'g'ri ketma-ketligi nima uchun muhim? (Masalan, tiplarni to'g'irlashdan oldin IQR hisoblash yoki matn tozalashdan oldin dublikat tekshirish nima oqibatga olib keladi?)"
+  },
+  {
+    "id": "4.1",
+    "section": 4,
+    "topic": "Birlashtirish va qayta shakllantirish (concat, merge, pivot, melt)",
+    "difficulty": "oson",
+    "type": "amaliy",
+    "question": "`yanvar` va `fevral` jadvallariga `oy` ustunini qo'shib, ularni ustma-ust (`concat`) birlashtiring va indeksni `0, 1, 2, ...` qilib qayta raqamlang."
+  },
+  {
+    "id": "4.2",
+    "section": 4,
+    "topic": "Birlashtirish va qayta shakllantirish (concat, merge, pivot, melt)",
+    "difficulty": "oson",
+    "type": "amaliy",
+    "question": "Bir xil indeksli `narxlar` va `qoldiq` jadvallarini yonma-yon birlashtiring."
+  },
+  {
+    "id": "4.3",
+    "section": 4,
+    "topic": "Birlashtirish va qayta shakllantirish (concat, merge, pivot, melt)",
+    "difficulty": "oson",
+    "type": "nazariy",
+    "question": "`pd.merge` dagi `inner`, `left`, `right`, `outer` birlashtirish turlari nimasi bilan farq qiladi? Standart (`default`) qiymat qaysi?"
+  },
+  {
+    "id": "4.4",
+    "section": 4,
+    "topic": "Birlashtirish va qayta shakllantirish (concat, merge, pivot, melt)",
+    "difficulty": "oson",
+    "type": "kod_tahlil",
+    "question": "`talabalar`da `id = [1, 2, 3, 4]`, `baholar`da `id = [1, 2, 3, 5]`. `inner`, `left`, `right` va `outer` merge natijasida nechta qator chiqadi?"
+  },
+  {
+    "id": "4.5",
+    "section": 4,
+    "topic": "Birlashtirish va qayta shakllantirish (concat, merge, pivot, melt)",
+    "difficulty": "oson",
+    "type": "amaliy",
+    "question": "Kalit ustun nomi `talabalar`da `'id'`, `davomat`da `'talaba_id'` bo'lsa, barcha talabalarni saqlab qolgan holda qanday birlashtirasiz?"
+  },
+  {
+    "id": "4.6",
+    "section": 4,
+    "topic": "Birlashtirish va qayta shakllantirish (concat, merge, pivot, melt)",
+    "difficulty": "orta",
+    "type": "amaliy",
+    "question": "`pd.merge` da qaysi qator faqat chap jadvaldan, qaysi biri faqat o'ngdan va qaysi biri ikkalasidan kelganini tekshirish uchun qaysi parametr ishlatiladi?"
+  },
+  {
+    "id": "4.7",
+    "section": 4,
+    "topic": "Birlashtirish va qayta shakllantirish (concat, merge, pivot, melt)",
+    "difficulty": "orta",
+    "type": "amaliy",
+    "question": "`talabalar_i` (`id` indeksda) jadvaliga indeksi `id` bo'lgan `telefon` jadvalini `join()` bilan qo'shing. `join()` standart holatda qaysi join turini bajaradi?"
+  },
+  {
+    "id": "4.8",
+    "section": 4,
+    "topic": "Birlashtirish va qayta shakllantirish (concat, merge, pivot, melt)",
+    "difficulty": "orta",
+    "type": "nazariy",
+    "question": "`pivot()` va `pivot_table()` o'rtasidagi asosiy farq nima? Qachon `pivot()` `ValueError` beradi?"
+  },
+  {
+    "id": "4.9",
+    "section": 4,
+    "topic": "Birlashtirish va qayta shakllantirish (concat, merge, pivot, melt)",
+    "difficulty": "orta",
+    "type": "amaliy",
+    "question": "`cheklar` (`kassir`, `kun`, `summa`) jadvalidan har bir kassir har kuni jami qancha savdo qilganini va qator/ustun jami (`All`) ni ko'rsatuvchi `pivot_table` tuzing."
+  },
+  {
+    "id": "4.10",
+    "section": 4,
+    "topic": "Birlashtirish va qayta shakllantirish (concat, merge, pivot, melt)",
+    "difficulty": "orta",
+    "type": "amaliy",
+    "question": "Keng jadval `harorat` (`shahar`, `Du`, `Se`, `Ch`) ni uzun (tidy) shaklga (`shahar`, `kun`, `harorat`) o'tkazing va har shaharning maksimal haroratini toping."
+  },
+  {
+    "id": "4.11",
+    "section": 4,
+    "topic": "Birlashtirish va qayta shakllantirish (concat, merge, pivot, melt)",
+    "difficulty": "orta",
+    "type": "amaliy",
+    "question": "`Age_group` va `Depression` kesishmasida har bir yosh guruhi ichidagi `Yes`/`No` ulushini foizda ko'rsatuvchi `crosstab` yozing."
+  },
+  {
+    "id": "4.12",
+    "section": 4,
+    "topic": "Birlashtirish va qayta shakllantirish (concat, merge, pivot, melt)",
+    "difficulty": "orta",
+    "type": "amaliy",
+    "question": "`keng` jadvalidan `s = keng.stack()` orqali ikki darajali indeksli (`filial`, `oy`) Series hosil qilindi. `'Yunusobod'` filialining `'Fevral'` qiymatini qanday olasiz va `filial`ni ustunga chiqarish uchun qanday `unstack` qilasiz?"
+  },
+  {
+    "id": "4.13",
+    "section": 4,
+    "topic": "Birlashtirish va qayta shakllantirish (concat, merge, pivot, melt)",
+    "difficulty": "murakkab",
+    "type": "kod_tahlil",
+    "question": "Chap jadvalda `id=1` 2 marta, o'ng jadvalda `id=1` 3 marta uchrasa, `pd.merge(chap, ong, on='id', how='inner')` natijasida `id=1` uchun nechta qator hosil bo'ladi?"
+  },
+  {
+    "id": "4.14",
+    "section": 4,
+    "topic": "Birlashtirish va qayta shakllantirish (concat, merge, pivot, melt)",
+    "difficulty": "murakkab",
+    "type": "amaliy",
+    "question": "Do'konning 2 ta filiali (`chilonzor`, `yunusobod`) savdo jadvallarini `concat` qilib, `mahsulotlar` (`narx`) bilan `merge` qiling, `tushum = soni * narx` hisoblang va `mahsulot × filial` jami tushum jadvalini tuzing."
+  },
+  {
+    "id": "4.15",
+    "section": 4,
+    "topic": "Birlashtirish va qayta shakllantirish (concat, merge, pivot, melt)",
+    "difficulty": "murakkab",
+    "type": "amaliy",
+    "question": "`talaba` jadvalidagi `oqish_soati`, `ijtimoiy_tarmoq`, `netflix` ustunlarini `id_vars` siz faqat 2 ta (`faoliyat`, `soat`) ustunli uzun jadvalga aylantiring."
+  },
+  {
+    "id": "5.1",
+    "section": 5,
+    "topic": "Tavsifiy statistika va korrelyatsiya",
+    "difficulty": "oson",
+    "type": "nazariy",
+    "question": "Maoshlar `[3, 3, 3.5, 4, 4.5, 5, 6, 58]` (mln so'm). O'rtacha (mean) va mediana qanday farqlanadi? Qaysi biri 'odatiy xodim' maoshini to'g'riroq ifodalaydi?"
+  },
+  {
+    "id": "5.2",
+    "section": 5,
+    "topic": "Tavsifiy statistika va korrelyatsiya",
+    "difficulty": "oson",
+    "type": "amaliy",
+    "question": "`s = pd.Series([5, 4, 5, 3, 5, 2, 4])` seriyasining o'rtachasi, medianasi va modasini (bitta butun son sifatida) hisoblang."
+  },
+  {
+    "id": "5.3",
+    "section": 5,
+    "topic": "Tavsifiy statistika va korrelyatsiya",
+    "difficulty": "oson",
+    "type": "nazariy",
+    "question": "Nima uchun `pandas`dagi `s.std()` va `numpy`dagi `np.std(s.values)` turlicha natija beradi? Ularni qanday tenglashtirish mumkin?"
+  },
+  {
+    "id": "5.4",
+    "section": 5,
+    "topic": "Tavsifiy statistika va korrelyatsiya",
+    "difficulty": "oson",
+    "type": "amaliy",
+    "question": "Masofa (km) va narx (so'm) ustunlaridan qaysi biri nisbatan ko'proq tarqoq ekanini **variatsiya koeffitsiyenti (CV)** orqali aniqlang."
+  },
+  {
+    "id": "5.5",
+    "section": 5,
+    "topic": "Tavsifiy statistika va korrelyatsiya",
+    "difficulty": "oson",
+    "type": "amaliy",
+    "question": "Eng yaxshi 10% talabaga stipendiya berish uchun minimal chegara ballni (90-percentil) va 75 ball olgan talabaning percentil rangini (necha foiz talabadan qat'iy yuqori) toping."
+  },
+  {
+    "id": "5.6",
+    "section": 5,
+    "topic": "Tavsifiy statistika va korrelyatsiya",
+    "difficulty": "orta",
+    "type": "kod_tahlil",
+    "question": "Hisoblamasdan ayting: `B = [4, 5, 5, 6]`, `C = [104, 105, 105, 106]`, `D = [8, 10, 10, 12]` to'plamlarining standart chetlanishlari qanday munosabatda?"
+  },
+  {
+    "id": "5.7",
+    "section": 5,
+    "topic": "Tavsifiy statistika va korrelyatsiya",
+    "difficulty": "orta",
+    "type": "amaliy",
+    "question": "Ali matematikadan 82 (sinf: $\\mu=70, \\sigma=8$), Vali fizikadan 88 (sinf: $\\mu=80, \\sigma=4$) oldi. Z-ball orqali qaysi biri o'z sinfiga nisbatan kuchliroq ekanini hisoblang."
+  },
+  {
+    "id": "5.8",
+    "section": 5,
+    "topic": "Tavsifiy statistika va korrelyatsiya",
+    "difficulty": "orta",
+    "type": "nazariy",
+    "question": "Normal taqsimotda **68–95–99.7** qoidasi nimani anglatadi? Uni pandasda `[mu - s, mu + s]` uchun qanday tekshirasiz?"
+  },
+  {
+    "id": "5.9",
+    "section": 5,
+    "topic": "Tavsifiy statistika va korrelyatsiya",
+    "difficulty": "orta",
+    "type": "nazariy",
+    "question": "`skew() > 0` (o'ngga og'gan) va `skew() < 0` (chapga og'gan) taqsimotda `mean` va `median` o'zaro qanday joylashadi?"
+  },
+  {
+    "id": "5.10",
+    "section": 5,
+    "topic": "Tavsifiy statistika va korrelyatsiya",
+    "difficulty": "orta",
+    "type": "amaliy",
+    "question": "`talabalar` jadvalida `ball` ustuni bilan mutlaq qiymat bo'yicha eng kuchli korrelyatsiyaga ega ustunni (o'zidan tashqari) toping."
+  },
+  {
+    "id": "5.11",
+    "section": 5,
+    "topic": "Tavsifiy statistika va korrelyatsiya",
+    "difficulty": "orta",
+    "type": "nazariy",
+    "question": "Pearson va Spearman korrelyatsiyasi o'rtasidagi farq nima? Qachon Spearman afzalroq?"
+  },
+  {
+    "id": "5.12",
+    "section": 5,
+    "topic": "Tavsifiy statistika va korrelyatsiya",
+    "difficulty": "murakkab",
+    "type": "kod_tahlil",
+    "question": "`x = np.arange(0, 11)` va `y = (x - 5) ** 2` uchun Pearson korrelyatsiyasi nechaga teng? Bu 'bog'liqlik yo'q' deganimi?"
+  },
+  {
+    "id": "5.13",
+    "section": 5,
+    "topic": "Tavsifiy statistika va korrelyatsiya",
+    "difficulty": "murakkab",
+    "type": "nazariy",
+    "question": "Muzqaymoq sotuvi va suvga cho'kish orasida $r = 0.63$ chiqdi, lekin faqat issiq kunlar (`harorat >= 28`) ichida $r = 0.17$ ga tushdi. Bu hodisa nima deyiladi?"
+  },
+  {
+    "id": "5.14",
+    "section": 5,
+    "topic": "Tavsifiy statistika va korrelyatsiya",
+    "difficulty": "murakkab",
+    "type": "nazariy",
+    "question": "Eksponensial (kuchli o'ngga og'gan) kutish vaqti taqsimotida Tukey (1.5·IQR) qoidasi juda ko'p outlier topdi. Nima uchun va ularni o'chirish to'g'rimi?"
+  },
+  {
+    "id": "5.15",
+    "section": 5,
+    "topic": "Tavsifiy statistika va korrelyatsiya",
+    "difficulty": "murakkab",
+    "type": "kod_tahlil",
+    "question": "260 qatorli `yetkazish_soat` ustunining `describe()` natijasi: `count=230, mean=7.9, std=21.4, min=-2.0, 50%=2.4, max=168.0`. Undagi 3 ta muammoni ayting."
+  },
+  {
+    "id": "6.1",
+    "section": 6,
+    "topic": "Matplotlib bilan vizualizatsiya",
+    "difficulty": "oson",
+    "type": "nazariy",
+    "question": "Qaysi savolga qaysi grafik mos keladi: 1) vaqt bo'yicha o'zgarish; 2) kategoriyalarni taqqoslash; 3) bitta sonli ustun taqsimoti; 4) ikki sonli ustun bog'liqligi?"
+  },
+  {
+    "id": "6.2",
+    "section": 6,
+    "topic": "Matplotlib bilan vizualizatsiya",
+    "difficulty": "oson",
+    "type": "amaliy",
+    "question": "`fig, ax = plt.subplots()` yordamida bir grafikda `s2025` (to'liq chiziq, `marker='o'`) va `s2024` (punktir `'--'`, `marker='s'`) chiziqlarini sarlavha, o'q nomlari va legenda bilan chizing."
+  },
+  {
+    "id": "6.3",
+    "section": 6,
+    "topic": "Matplotlib bilan vizualizatsiya",
+    "difficulty": "oson",
+    "type": "amaliy",
+    "question": "Grafikka yillik o'rtacha darajada gorizontal punktir chiziq (`axhline`) va maksimal nuqtaga strelkali izoh (`annotate`) qo'shing."
+  },
+  {
+    "id": "6.4",
+    "section": 6,
+    "topic": "Matplotlib bilan vizualizatsiya",
+    "difficulty": "oson",
+    "type": "amaliy",
+    "question": "`df['shahar'].value_counts()` ni **saralangan gorizontal bar** (`barh`) qilib chizing (eng kattasi tepada) va har ustunga raqam yozing (`bar_label`)."
+  },
+  {
+    "id": "6.5",
+    "section": 6,
+    "topic": "Matplotlib bilan vizualizatsiya",
+    "difficulty": "oson",
+    "type": "nazariy",
+    "question": "Nima uchun bar chartda $y$ o'qini `0` dan boshlamaslik (masalan `ylim(100, 450)`) vizual yolg'on hisoblanadi?"
+  },
+  {
+    "id": "6.6",
+    "section": 6,
+    "topic": "Matplotlib bilan vizualizatsiya",
+    "difficulty": "orta",
+    "type": "amaliy",
+    "question": "Har bir shahar bo'yicha `ball`ning o'rtachasi (`mean`) va standart chetlanishini (`std`) xato chiziqlari (`yerr=`, `capsize=6`) bilan bar chartda tasvirlang."
+  },
+  {
+    "id": "6.7",
+    "section": 6,
+    "topic": "Matplotlib bilan vizualizatsiya",
+    "difficulty": "orta",
+    "type": "kod_tahlil",
+    "question": "Nima uchun `plt.show()` dan **keyin** `plt.savefig('rasm.png')` chaqirilsa bo'sh oq rasm saqlanadi? To'g'ri usul qanday?"
+  },
+  {
+    "id": "6.8",
+    "section": 6,
+    "topic": "Matplotlib bilan vizualizatsiya",
+    "difficulty": "orta",
+    "type": "amaliy",
+    "question": "`df['boy']`, `df['ball']` va rang sifatida `df['telefon_min']` dan foydalanib, `colorbar`li scatter plot chizing."
+  },
+  {
+    "id": "6.9",
+    "section": 6,
+    "topic": "Matplotlib bilan vizualizatsiya",
+    "difficulty": "orta",
+    "type": "amaliy",
+    "question": "2×2 panelli dashboard (`plt.subplots(2, 2, figsize=(11, 7))`) yarating va har bir panelga mos sarlavha qo'yib, ular ustma-ust tushmasligini ta'minlang."
+  },
+  {
+    "id": "6.10",
+    "section": 6,
+    "topic": "Matplotlib bilan vizualizatsiya",
+    "difficulty": "orta",
+    "type": "amaliy",
+    "question": "`df['uyqu']` ustunida `NaN` bor. `ax.boxplot(df['uyqu'])` chizilganda quti ko'rinmay qolmasligi uchun nima qilish kerak?"
+  },
+  {
+    "id": "6.11",
+    "section": 6,
+    "topic": "Matplotlib bilan vizualizatsiya",
+    "difficulty": "orta",
+    "type": "amaliy",
+    "question": "5 ta fakultet ichidan faqat yetakchisini `'orangered'`, qolgan 4 tasini `'lightsteelblue'` rangda kamayish tartibida bar chart qiling."
+  },
+  {
+    "id": "6.12",
+    "section": 6,
+    "topic": "Matplotlib bilan vizualizatsiya",
+    "difficulty": "orta",
+    "type": "amaliy",
+    "question": "Vaqt qatorida ma'lum vaqt oralig'idagi (masalan, hujum soatlari) anomaliyani fondagi rangli polosa bilan ajratib ko'rsatish uchun qaysi funksiya ishlatiladi?"
+  },
+  {
+    "id": "6.13",
+    "section": 6,
+    "topic": "Matplotlib bilan vizualizatsiya",
+    "difficulty": "murakkab",
+    "type": "amaliy",
+    "question": "Katta hajmli (4 000+ nuqta) scatter plotda nuqtalar bir-birini to'liq bosib qo'yishi (overplotting) muammosini kamaytirish uchun qaysi 2 parametrni sozlaysiz?"
+  },
+  {
+    "id": "6.14",
+    "section": 6,
+    "topic": "Matplotlib bilan vizualizatsiya",
+    "difficulty": "murakkab",
+    "type": "nazariy",
+    "question": "Yomon grafikni tuzatish (makeover) da e'tibor beriladigan 5 ta asosiy prinsipni sanab bering."
+  },
+  {
+    "id": "6.15",
+    "section": 6,
+    "topic": "Matplotlib bilan vizualizatsiya",
+    "difficulty": "murakkab",
+    "type": "amaliy",
+    "question": "Pie chartda `Depression` ustunining `Yes`/`No` foizlarini 1 xona aniqlik bilan ko'rsating va chapdagi ortiqcha y-yorliqni olib tashlang."
+  },
+  {
+    "id": "7.1",
+    "section": 7,
+    "topic": "Seaborn bilan vizualizatsiya",
+    "difficulty": "oson",
+    "type": "nazariy",
+    "question": "Seaborn nima uchun **tidy (uzun)** formatdagi jadvalni talab qiladi? Keng (wide) jadvalni qanday tayyorlaysiz?"
+  },
+  {
+    "id": "7.2",
+    "section": 7,
+    "topic": "Seaborn bilan vizualizatsiya",
+    "difficulty": "oson",
+    "type": "amaliy",
+    "question": "`talaba` jadvalida `oqish_soati` ($x$) va `ball` ($y$) uchun `jins` bo'yicha ranglangan scatter plot chizing."
+  },
+  {
+    "id": "7.3",
+    "section": 7,
+    "topic": "Seaborn bilan vizualizatsiya",
+    "difficulty": "oson",
+    "type": "amaliy",
+    "question": "`oqish_soati` uchun 20 ta ustunli histogramma va ustiga silliq zichlik chizig'ini (`kde`) chizing."
+  },
+  {
+    "id": "7.4",
+    "section": 7,
+    "topic": "Seaborn bilan vizualizatsiya",
+    "difficulty": "oson",
+    "type": "nazariy",
+    "question": "`sns.kdeplot` va `sns.violinplot` da `cut=0` va `common_norm=False` parametrlari nima vazifa bajaradi?"
+  },
+  {
+    "id": "7.5",
+    "section": 7,
+    "topic": "Seaborn bilan vizualizatsiya",
+    "difficulty": "oson",
+    "type": "amaliy",
+    "question": "`ota_ona_talimi` ustuni bo'yicha gorizontal `countplot` chizing (eng ko'pi tepada, raqamlar bilan)."
+  },
+  {
+    "id": "7.6",
+    "section": 7,
+    "topic": "Seaborn bilan vizualizatsiya",
+    "difficulty": "orta",
+    "type": "kod_tahlil",
+    "question": "1000 qatorli `talaba` jadvalida `countplot` chizilganda ustunlar yig'indisi 909 chiqdi. Qolgan 91 ta talaba qayoqqa ketdi va buni qanday tuzatasiz?"
+  },
+  {
+    "id": "7.7",
+    "section": 7,
+    "topic": "Seaborn bilan vizualizatsiya",
+    "difficulty": "orta",
+    "type": "nazariy",
+    "question": "`boxplot`, `violinplot` va `swarmplot` qaysi holatlarda bir-biridan afzal? Nima uchun 1000+ nuqtada `swarmplot` ishlatilmaydi?"
+  },
+  {
+    "id": "7.8",
+    "section": 7,
+    "topic": "Seaborn bilan vizualizatsiya",
+    "difficulty": "orta",
+    "type": "amaliy",
+    "question": "`ruhiy_toifa` bo'yicha `ball` uchun violinplot ustiga 90 talabalik namunaning `swarmplot`ini qo'shing."
+  },
+  {
+    "id": "7.9",
+    "section": 7,
+    "topic": "Seaborn bilan vizualizatsiya",
+    "difficulty": "orta",
+    "type": "amaliy",
+    "question": "9 ta sonli ustunning korrelyatsiya matritsasini **yuqori uchburchagi yashirilgan** va to'g'ri ikki tomonlama palitrali heatmapda chizing."
+  },
+  {
+    "id": "7.10",
+    "section": 7,
+    "topic": "Seaborn bilan vizualizatsiya",
+    "difficulty": "orta",
+    "type": "nazariy",
+    "question": "Seaborn'da **axes-level** (`histplot`, `boxplot`, `regplot`, `heatmap`) va **figure-level** (`displot`, `catplot`, `lmplot`, `pairplot`) funksiyalarning asosiy farqi nima?"
+  },
+  {
+    "id": "7.11",
+    "section": 7,
+    "topic": "Seaborn bilan vizualizatsiya",
+    "difficulty": "orta",
+    "type": "amaliy",
+    "question": "`lmplot` yordamida `oqish_soati` va `ball` bog'liqligini `ish` (`Yes`/`No`) bo'yicha ikki alohida regressiya chizig'i bilan tasvirlang."
+  },
+  {
+    "id": "7.12",
+    "section": 7,
+    "topic": "Seaborn bilan vizualizatsiya",
+    "difficulty": "orta",
+    "type": "amaliy",
+    "question": "`ruhiy_holat` (1–10 tartiblangan baho) bo'yicha o'rtacha `ball` trendini 95% ishonch oralig'i bilan `pointplot`da chizing. Ikki guruhning ishonch oralig'i ustma-ust tushsa nimani anglatadi?"
+  },
+  {
+    "id": "7.13",
+    "section": 7,
+    "topic": "Seaborn bilan vizualizatsiya",
+    "difficulty": "murakkab",
+    "type": "amaliy",
+    "question": "`sns.pairplot` yordamida `['oqish_soati', 'netflix', 'ball']` ustunlarining takrorlanmaydigan (faqat pastki uchburchak) regressiya juft grafiklarini chizing."
+  },
+  {
+    "id": "7.14",
+    "section": 7,
+    "topic": "Seaborn bilan vizualizatsiya",
+    "difficulty": "murakkab",
+    "type": "amaliy",
+    "question": "`displot` yordamida `oqish_soati` histogrammasini `internet` sifati (`Poor`, `Average`, `Good`) bo'yicha 3 ta alohida panelda chizing."
+  },
+  {
+    "id": "7.15",
+    "section": 7,
+    "topic": "Seaborn bilan vizualizatsiya",
+    "difficulty": "murakkab",
+    "type": "nazariy",
+    "question": "Diskret qiymatli `ruhiy_holat` (1, 2, ..., 10) uchun `regplot` chizganda nima uchun `x_jitter=0.2` qo'shish foydali?"
+  },
+  {
+    "id": "8.1",
+    "section": 8,
+    "topic": "Machine Learning asoslari (scikit-learn)",
+    "difficulty": "oson",
+    "type": "nazariy",
+    "question": "**Supervised** (nazoratli) va **Unsupervised** (nazoratsiz) o'rganish farqi nima? Regressiya va klassifikatsiyaga bittadan misol keltiring."
+  },
+  {
+    "id": "8.2",
+    "section": 8,
+    "topic": "Machine Learning asoslari (scikit-learn)",
+    "difficulty": "oson",
+    "type": "amaliy",
+    "question": "`X` va `y` ni 80% train va 20% test qismlariga `random_state=42` bilan ajrating (klassifikatsiyada sinflar nisbatini saqlab)."
+  },
+  {
+    "id": "8.3",
+    "section": 8,
+    "topic": "Machine Learning asoslari (scikit-learn)",
+    "difficulty": "oson",
+    "type": "nazariy",
+    "question": "**Overfitting** (haddan tashqari moslashish) va **Underfitting** (yetarlicha o'rganmaslik) qanday aniqlanadi?"
+  },
+  {
+    "id": "8.4",
+    "section": 8,
+    "topic": "Machine Learning asoslari (scikit-learn)",
+    "difficulty": "oson",
+    "type": "nazariy",
+    "question": "Nima uchun `StandardScaler` yoki `SimpleImputer` ni `train_test_split` dan **oldin** butun datasetda `fit_transform()` qilish xato hisoblanadi?"
+  },
+  {
+    "id": "8.5",
+    "section": 8,
+    "topic": "Machine Learning asoslari (scikit-learn)",
+    "difficulty": "oson",
+    "type": "amaliy",
+    "question": "`LinearRegression` modelini o'qitib, test to'plamida `MAE`, `RMSE` va `R2` metrikalarini hisoblang."
+  },
+  {
+    "id": "8.6",
+    "section": 8,
+    "topic": "Machine Learning asoslari (scikit-learn)",
+    "difficulty": "orta",
+    "type": "nazariy",
+    "question": "Sinflar nomutanosib bo'lganda (masalan 95% sog'lom, 5% kasal) nima uchun faqat **Accuracy** metrikasiga ishonish xavfli? Qaysi metrikalar kerak?"
+  },
+  {
+    "id": "8.7",
+    "section": 8,
+    "topic": "Machine Learning asoslari (scikit-learn)",
+    "difficulty": "orta",
+    "type": "nazariy",
+    "question": "**Precision** va **Recall** formulalari va amaliy farqi nima? Tibbiy skriningda qaysi biri muhimroq?"
+  },
+  {
+    "id": "8.8",
+    "section": 8,
+    "topic": "Machine Learning asoslari (scikit-learn)",
+    "difficulty": "orta",
+    "type": "amaliy",
+    "question": "Sonli ustunlar uchun `SimpleImputer(median) + StandardScaler`, kategoriyali ustunlar uchun `SimpleImputer(most_frequent) + OneHotEncoder(handle_unknown='ignore')` ni bitta `ColumnTransformer`ga jamlang."
+  },
+  {
+    "id": "8.9",
+    "section": 8,
+    "topic": "Machine Learning asoslari (scikit-learn)",
+    "difficulty": "orta",
+    "type": "nazariy",
+    "question": "`OneHotEncoder` da `handle_unknown='ignore'` parametri nima uchun kerak?"
+  },
+  {
+    "id": "8.10",
+    "section": 8,
+    "topic": "Machine Learning asoslari (scikit-learn)",
+    "difficulty": "orta",
+    "type": "amaliy",
+    "question": "5-qatlamli **Cross-Validation** (`cross_val_score`) yordamida `Pipeline`ning o'rtacha F1 ballini hisoblang."
+  },
+  {
+    "id": "8.11",
+    "section": 8,
+    "topic": "Machine Learning asoslari (scikit-learn)",
+    "difficulty": "orta",
+    "type": "nazariy",
+    "question": "Chiziqli modellarda (`LinearRegression`, `LogisticRegression`, `KNN`, `SVM`) nima uchun `StandardScaler` muhim, lekin daraxt modellari (`DecisionTree`, `RandomForest`) uchun unchalik shart emas?"
+  },
+  {
+    "id": "8.12",
+    "section": 8,
+    "topic": "Machine Learning asoslari (scikit-learn)",
+    "difficulty": "orta",
+    "type": "amaliy",
+    "question": "Klassifikatsiya modeli uchun `confusion_matrix` va `classification_report` chiqaring."
+  },
+  {
+    "id": "8.13",
+    "section": 8,
+    "topic": "Machine Learning asoslari (scikit-learn)",
+    "difficulty": "murakkab",
+    "type": "nazariy",
+    "question": "**Ridge (L2)** va **Lasso (L1)** regulyarizatsiyasi nimasi bilan farq qiladi? Qaysi biri keraksiz belgilarni (feature selection) 0 ga tushira oladi?"
+  },
+  {
+    "id": "8.14",
+    "section": 8,
+    "topic": "Machine Learning asoslari (scikit-learn)",
+    "difficulty": "murakkab",
+    "type": "nazariy",
+    "question": "**MAE** va **RMSE** metrikalari o'rtasidagi farq nima? Katta outlier xatolarni qattiqroq jazolash kerak bo'lsa qaysi biri tanlanadi?"
+  },
+  {
+    "id": "8.15",
+    "section": 8,
+    "topic": "Machine Learning asoslari (scikit-learn)",
+    "difficulty": "murakkab",
+    "type": "amaliy",
+    "question": "O'qitilgan `RandomForestClassifier` ichidan eng muhim top-5 xususiyatni (feature importance) `Series` ko'rinishida kamayish tartibida chiqaring."
+  }
+]
