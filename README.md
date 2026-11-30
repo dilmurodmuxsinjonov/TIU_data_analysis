@@ -42,6 +42,15 @@ Imtihonga mustaqil tayyorlanish uchun barcha 8 bo'lim (NumPy, Pandas, Tozalash, 
 - **Alohida javoblar kaliti (120 ta):** [`savollar_bazasi/javoblar.md`](./savollar_bazasi/javoblar.md) | [`javoblar_bazasi.json`](./savollar_bazasi/javoblar_bazasi.json)
 - **Interaktiv sinov daftari (Jupyter):** [`savollar_bazasi/amaliy_sinov_mashq.ipynb`](./savollar_bazasi/amaliy_sinov_mashq.ipynb)
 
+## Offline O'zbekcha Jupyter AI Makro (`jupyter_ai_macro`)
+
+Lokal Ollama modeli yordamida Jupyter muhitida o'zbek tilidagi savollarga internetsiz javob generatsiya qilib, buferga yozuvchi va `A` signali beruvchi fon agenti:
+
+- **Texnik topshiriq (v1.1):** [`jupyter_ai_macro/TZ.md`](./jupyter_ai_macro/TZ.md)
+- **Foydalanish qo'llanmasi:** [`jupyter_ai_macro/README.md`](./jupyter_ai_macro/README.md)
+- **Bitta buyruqli o'rnatuvchilar:** [`install.ps1`](./jupyter_ai_macro/install.ps1) (Windows) | [`install.sh`](./jupyter_ai_macro/install.sh) (Linux/macOS)
+- **Avtomatlashtirilgan testlar:** [`tests/test_jupyter_ai_macro.py`](./tests/test_jupyter_ai_macro.py)
+
 ## Eslatma
 - Har bir papkada notebook ishlashi uchun kerakli `.csv` va `.py` fayllar birga joylashtirilgan.
 - Barcha notebooklar `jupyter nbconvert --execute` orqali to'liq ishga tushirilgan va barcha tekshiruv (`assert`) katakchalari muvaffaqiyatli o'tgan.
