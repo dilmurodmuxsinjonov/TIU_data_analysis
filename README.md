@@ -15,6 +15,7 @@ Barcha papkalar topshiriq berilgan **sana ketma-ketligida** tartiblangan.
 | 5 | `2026-11-13` | **10-amaliyot:** `seaborn` bilan odatlar va imtihon natijasi (`student_habits_performance.csv`) | [`amaliyot-10-seaborn-odatlar.ipynb`](./05_2026-11-13_amaliyot_10_seaborn/amaliyot-10-seaborn-odatlar.ipynb) | ✅ Bajarilgan |
 | 6 | `2026-11-20` | **7-amaliyot:** Statistik detektiv — sonlar ortidagi haqiqat (`mean/median/mode`, `std/CV`, IQR/Tukey, `z-score`, Pearson/Spearman) | [`amaliyot-07-statistika.ipynb`](./06_2026-11-20_amaliyot_07_statistika/amaliyot-07-statistika.ipynb) | ✅ Bajarilgan |
 | 7 | `2026-11-26` | **Yakuniy amaliy ish:** Talabalar hayoti — 36 ta mustaqil topshiriq (`Student_Depression_Dataset.csv` + eksport fayllar) | [`Data_Analysis_namunalar_va_topshiriqlar.ipynb`](./07_2026-11-26_talabalar_hayoti_tahlil/Data_Analysis_namunalar_va_topshiriqlar.ipynb) | ✅ Bajarilgan |
+| 8 | `2026-12-04` | **10-amaliyot (Groupby):** «Superstore» — `groupby`, `agg`, `transform`, `filter`, `crosstab`, `pivot_table` (`90/90` avto-tekshiruv + direktorga hisobot) | [`amaliyot-10-superstore.ipynb`](./08_2026-12-04_groupby_amaliyot/amaliyot-10-superstore.ipynb) | ✅ Bajarilgan |
 
 ## Tayyor kodlar kutubxonasi (`da_utils` + Jupyter Snippets)
 
