@@ -53,6 +53,36 @@ Lokal Ollama modeli yordamida Jupyter muhitida o'zbek tilidagi savollarga intern
 - **Bitta buyruqli o'rnatuvchilar:** [`install.ps1`](./jupyter_ai_macro/install.ps1) (Windows) | [`install.sh`](./jupyter_ai_macro/install.sh) (Linux/macOS)
 - **Avtomatlashtirilgan testlar:** [`tests/test_jupyter_ai_macro.py`](./tests/test_jupyter_ai_macro.py)
 
+## Sertifikatlar
+
+Data Analysis yo'nalishi bo'yicha olingan sertifikatlar ([`sertifikatlar/`](./sertifikatlar/)):
+
+| # | Yo'nalish | Fayl |
+|---:|---|---|
+| 1 | Python | [`python.png`](./sertifikatlar/python.png) |
+| 2 | Pandas | [`pandas.png`](./sertifikatlar/pandas.png) |
+| 3 | Data Cleaning | [`data-cleaning.png`](./sertifikatlar/data-cleaning.png) |
+| 4 | Data Visualization | [`data-visualization.png`](./sertifikatlar/data-visualization.png) |
+| 5 | Intro to SQL | [`intro-to-sql.png`](./sertifikatlar/intro-to-sql.png) |
+| 6 | Advanced SQL | [`advanced-sql.png`](./sertifikatlar/advanced-sql.png) |
+
+<details>
+<summary>Sertifikatlarni ko'rish (6 ta)</summary>
+
+| Python | Pandas |
+|---|---|
+| ![Python](./sertifikatlar/python.png) | ![Pandas](./sertifikatlar/pandas.png) |
+
+| Data Cleaning | Data Visualization |
+|---|---|
+| ![Data Cleaning](./sertifikatlar/data-cleaning.png) | ![Data Visualization](./sertifikatlar/data-visualization.png) |
+
+| Intro to SQL | Advanced SQL |
+|---|---|
+| ![Intro to SQL](./sertifikatlar/intro-to-sql.png) | ![Advanced SQL](./sertifikatlar/advanced-sql.png) |
+
+</details>
+
 ## Eslatma
 - Har bir papkada notebook ishlashi uchun kerakli `.csv` va `.py` fayllar birga joylashtirilgan.
 - Barcha notebooklar `jupyter nbconvert --execute` orqali to'liq ishga tushirilgan va barcha tekshiruv (`assert`) katakchalari muvaffaqiyatli o'tgan.
