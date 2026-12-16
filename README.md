@@ -18,6 +18,21 @@ Barcha papkalar topshiriq berilgan **sana ketma-ketligida** tartiblangan.
 | 8 | `2026-12-04` | **10-amaliyot (Groupby):** «Superstore» — `groupby`, `agg`, `transform`, `filter`, `crosstab`, `pivot_table` (`90/90` avto-tekshiruv + direktorga hisobot) | [`amaliyot-10-superstore.ipynb`](./08_2026-12-04_groupby_amaliyot/amaliyot-10-superstore.ipynb) | ✅ Bajarilgan |
 | 9 | `2026-12-11` | **11-amaliyot (Vaqt qatorlari):** Melburn kunlik minimal harorati (`resample`, `rolling`, `ewm`, `seasonal_decompose`, `plot_acf`, `shift`/`diff`) | [`amaliyot_11_timeseries.ipynb`](./10_2026-12-11_amaliyot_11_timeseries/amaliyot_11_timeseries.ipynb) | ✅ Bajarilgan |
 
+## Ma'ruzalar (1–10 qismlar)
+
+| # | Fayl | Mavzu |
+|---:|---|---|
+| 1 | [`maruza-01-kirish.pdf`](./maruzalar/maruza-01-kirish.pdf) | Ma'lumotlar tahlili — Kirish (DIKW, Git/GitHub, muhit) |
+| 2 | [`maruza-02-numpy.pdf`](./maruzalar/maruza-02-numpy.pdf) | NumPy — vektorlashgan hisob |
+| 3 | [`maruza-03-pandas.pdf`](./maruzalar/maruza-03-pandas.pdf) | Pandas asoslari |
+| 4 | [`maruza-04-yuklash.pdf`](./maruzalar/maruza-04-yuklash.pdf) | Ma'lumotlarni yuklash |
+| 5 | [`maruza-05-tozalash.pdf`](./maruzalar/maruza-05-tozalash.pdf) | Ma'lumotlarni tozalash va tayyorlash |
+| 6 | [`maruza-06-reshape.pdf`](./maruzalar/maruza-06-reshape.pdf) | Ma'lumotlarni birlashtirish va qayta shakllantirish |
+| 7 | [`maruza-07-statistika.pdf`](./maruzalar/maruza-07-statistika.pdf) | Tavsifiy statistika |
+| 8 | [`maruza-08-matplotlib.pdf`](./maruzalar/maruza-08-matplotlib.pdf) | Matplotlib bilan vizualizatsiya |
+| 9 | [`maruza-09-seaborn.pdf`](./maruzalar/maruza-09-seaborn.pdf) | Seaborn bilan vizualizatsiya |
+| 10 | [`maruza-10-groupby.pdf`](./maruzalar/maruza-10-groupby.pdf) | Guruhlash (`groupby`, `agg`, `transform`, `filter`) |
+
 ## Tayyor kodlar kutubxonasi (`da_utils` + Jupyter Snippets)
 
 Istalgan Jupyter notebookda qayta ishlatiladigan tayyor funksiyalar to'plami va barcha mavzular bo'yicha snippetlar katalogi:
