@@ -20,18 +20,18 @@ Barcha papkalar topshiriq berilgan **sana ketma-ketligida** tartiblangan.
 
 ## Ma'ruzalar (1–10 qismlar)
 
-| # | Fayl | Mavzu |
-|---:|---|---|
-| 1 | [`maruza-01-kirish.pdf`](./maruzalar/maruza-01-kirish.pdf) | Ma'lumotlar tahlili — Kirish (DIKW, Git/GitHub, muhit) |
-| 2 | [`maruza-02-numpy.pdf`](./maruzalar/maruza-02-numpy.pdf) | NumPy — vektorlashgan hisob |
-| 3 | [`maruza-03-pandas.pdf`](./maruzalar/maruza-03-pandas.pdf) | Pandas asoslari |
-| 4 | [`maruza-04-yuklash.pdf`](./maruzalar/maruza-04-yuklash.pdf) | Ma'lumotlarni yuklash |
-| 5 | [`maruza-05-tozalash.pdf`](./maruzalar/maruza-05-tozalash.pdf) | Ma'lumotlarni tozalash va tayyorlash |
-| 6 | [`maruza-06-reshape.pdf`](./maruzalar/maruza-06-reshape.pdf) | Ma'lumotlarni birlashtirish va qayta shakllantirish |
-| 7 | [`maruza-07-statistika.pdf`](./maruzalar/maruza-07-statistika.pdf) | Tavsifiy statistika |
-| 8 | [`maruza-08-matplotlib.pdf`](./maruzalar/maruza-08-matplotlib.pdf) | Matplotlib bilan vizualizatsiya |
-| 9 | [`maruza-09-seaborn.pdf`](./maruzalar/maruza-09-seaborn.pdf) | Seaborn bilan vizualizatsiya |
-| 10 | [`maruza-10-groupby.pdf`](./maruzalar/maruza-10-groupby.pdf) | Guruhlash (`groupby`, `agg`, `transform`, `filter`) |
+| # | Fayl | Mavzu | Colab Uy vazifasi |
+|---:|---|---|---|
+| 1 | [`maruza-01-kirish.pdf`](./maruzalar/maruza-01-kirish.pdf) | Ma'lumotlar tahlili — Kirish (DIKW, Git/GitHub, muhit) | [`01_kirish_uy_vazifasi.ipynb`](./maruzalar_amaliyot/01_kirish_uy_vazifasi.ipynb) |
+| 2 | [`maruza-02-numpy.pdf`](./maruzalar/maruza-02-numpy.pdf) | NumPy — vektorlashgan hisob | [`02_numpy_uy_vazifasi.ipynb`](./maruzalar_amaliyot/02_numpy_uy_vazifasi.ipynb) |
+| 3 | [`maruza-03-pandas.pdf`](./maruzalar/maruza-03-pandas.pdf) | Pandas asoslari | [`03_pandas_uy_vazifasi.ipynb`](./maruzalar_amaliyot/03_pandas_uy_vazifasi.ipynb) |
+| 4 | [`maruza-04-yuklash.pdf`](./maruzalar/maruza-04-yuklash.pdf) | Ma'lumotlarni yuklash | [`04_yuklash_formatlar_uy_vazifasi.ipynb`](./maruzalar_amaliyot/04_yuklash_formatlar_uy_vazifasi.ipynb) |
+| 5 | [`maruza-05-tozalash.pdf`](./maruzalar/maruza-05-tozalash.pdf) | Ma'lumotlarni tozalash va tayyorlash | — |
+| 6 | [`maruza-06-reshape.pdf`](./maruzalar/maruza-06-reshape.pdf) | Ma'lumotlarni birlashtirish va qayta shakllantirish | — |
+| 7 | [`maruza-07-statistika.pdf`](./maruzalar/maruza-07-statistika.pdf) | Tavsifiy statistika | — |
+| 8 | [`maruza-08-matplotlib.pdf`](./maruzalar/maruza-08-matplotlib.pdf) | Matplotlib bilan vizualizatsiya | — |
+| 9 | [`maruza-09-seaborn.pdf`](./maruzalar/maruza-09-seaborn.pdf) | Seaborn bilan vizualizatsiya | — |
+| 10 | [`maruza-10-groupby.pdf`](./maruzalar/maruza-10-groupby.pdf) | Guruhlash (`groupby`, `agg`, `transform`, `filter`) | — |
 
 ## Tayyor kodlar kutubxonasi (`da_utils` + Jupyter Snippets)
 
