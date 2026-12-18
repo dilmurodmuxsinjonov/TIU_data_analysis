@@ -4,6 +4,17 @@ Ushbu repozitoriy **Tashkent International University (TIU)** — *Data Analysis
 
 Barcha papkalar topshiriq berilgan **sana ketma-ketligida** tartiblangan.
 
+## 1–4 Mavzular: Ma'ruza kodlari va Uy vazifalari (Alohida belgilangan)
+
+Har bir mavzu bo'yicha **ma'ruza ichidagi barcha amaliy kodlar** hamda **uy vazifalari** alohida Colab-mos va bajarilgan (`executed`) notebooklarda jamlangan:
+
+| Mavzu | Nomi | Ichidagi kodlar va topshiriqlar | GitHub Notebook | Google Colab |
+|---:|---|---|---|---|
+| **1-mavzu** | **Ma'lumotlar tahliliga kirish** | SQL vs Pandas (`sqlite3`), ma'lumot turlari, Git/GitHub, `.gitignore`, loyiha tuzilishi, DIKW & 4 bosqichli tahlil | [`01_kirish_uy_vazifasi.ipynb`](./maruzalar_amaliyot/01_kirish_uy_vazifasi.ipynb) | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/dilmurodmuxsinjonov/TIU_data_analysis/blob/main/maruzalar_amaliyot/01_kirish_uy_vazifasi.ipynb) |
+| **2-mavzu** | **NumPy asoslari** | Python vs NumPy tezlik, `ndarray`, `arange`/`linspace`, broadcasting, slicing (view vs copy), boolean/fancy indexing, `np.where`, `axis`, `10×5` ballar, 1000×500 Random Walk | [`02_numpy_uy_vazifasi.ipynb`](./maruzalar_amaliyot/02_numpy_uy_vazifasi.ipynb) | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/dilmurodmuxsinjonov/TIU_data_analysis/blob/main/maruzalar_amaliyot/02_numpy_uy_vazifasi.ipynb) |
+| **3-mavzu** | **Pandas asoslari** | `Series` & indeks moslashtirish, `DataFrame`, `info`/`describe`, `loc`/`iloc`, `query()`, `rename`/`drop`/`sort_values`, savdo mini-tahlili, Kitoblar katalogi | [`03_pandas_uy_vazifasi.ipynb`](./maruzalar_amaliyot/03_pandas_uy_vazifasi.ipynb) | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/dilmurodmuxsinjonov/TIU_data_analysis/blob/main/maruzalar_amaliyot/03_pandas_uy_vazifasi.ipynb) |
+| **4-mavzu** | **Ma'lumotlarni yuklash va formatlar** | `read_csv` (`sep=';'`, `usecols`, `dtype`), `ExcelWriter`/`sheet_name=None`, `json_normalize`, `read_sql`/`to_sql`, CSV/Excel/JSON/Parquet taqqoslash, CBU API (`utf-8-sig`), `500k` chunking + xotira | [`04_yuklash_formatlar_uy_vazifasi.ipynb`](./maruzalar_amaliyot/04_yuklash_formatlar_uy_vazifasi.ipynb) | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/dilmurodmuxsinjonov/TIU_data_analysis/blob/main/maruzalar_amaliyot/04_yuklash_formatlar_uy_vazifasi.ipynb) |
+
 ## Topshiriqlar ro'yxati
 
 | # | Sana | Mavzu | Notebook | Holat |
